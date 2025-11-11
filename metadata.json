@@ -1,0 +1,5 @@
+{
+  "name": "Excalibur",
+  "description": "An application to query, visualize, and analyze data from a KDB+ database using an intuitive interface with tables, pivot tables, and charts. Configurations can be saved for later use.",
+  "requestFramePermissions": []
+}
